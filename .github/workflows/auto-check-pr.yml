@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   validate-pr:
+    timeout-minutes: 3
     runs-on: [self-hosted, arm64]
     steps:
       - name: Validate PR
